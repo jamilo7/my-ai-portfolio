@@ -1,1 +1,2 @@
-# my-ai-portfolio
+# NAME : MOHAMMAD JAMIL KAFIL.S
+# DEPARTMENT : B.TECH CHEMICAL
