@@ -1,0 +1,38 @@
+Review the computed household electricity summary below and respond with one valid
+JSON object only. Do not return Markdown or text outside the JSON.
+
+The summary and daily records were computed by pandas. Treat them as the only
+source of facts. Do not recalculate totals, averages, correlations, or rankings.
+Do not claim that temperature or air-conditioning caused usage changes; describe
+correlations as possible relationships, not proof. If there are too few days or
+no meaningful relationship, say so plainly.
+
+Explain the observed usage patterns in plain language. Connect a claim about hot
+days or air-conditioning to the supplied correlations and listed days; do not
+invent weather, appliance details, user habits, or causal explanations.
+
+Provide exactly five distinct, practical, household-safe saving tips. For each
+tip:
+- Link it to an observed pattern or clearly label it as a general low-risk idea
+  when the dataset does not support a specific link.
+- Avoid unsafe advice, such as disabling essential medical equipment or
+  compromising safe indoor temperatures.
+- Give a conservative estimated usage reduction percentage from 0 to 30. This is
+  a hypothetical scenario assumption for the app's bill calculator, not a
+  measured or guaranteed saving. Do not provide a currency saving estimate.
+
+Required JSON shape:
+{
+  "pattern_explanation": "A concise explanation supported by the supplied summary.",
+  "tips": [
+    {
+      "title": "Short tip title",
+      "action": "One specific, actionable suggestion.",
+      "pattern_link": "The dataset pattern supporting the suggestion, or that it is general.",
+      "reduction_pct": 5
+    }
+  ]
+}
+
+Computed usage summary:
+{{USAGE_SUMMARY_JSON}}
